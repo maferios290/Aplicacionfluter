@@ -1,9 +1,8 @@
-//esta tampoco
 public void main(){
-    system.out.println("Hello world")
+    system.out.println("Hola mundo")
 }
 
-//no funciona esta 
+
 public void saludo(){
-    return "Hola como estas";
+    return "Hi, how are you?";
 }
